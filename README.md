@@ -113,7 +113,7 @@ type BookingAttractionInfo = {
   url?: string;
   name?: string;
   image?: string;
-  price?: unknown;
+  price?: number;
   rating?: number;
   address?: unknown;
   currency?: string;
@@ -121,7 +121,7 @@ type BookingAttractionInfo = {
   description?: unknown;
   review_count?: number;
   review_label?: string;
-  price_display?: unknown;
+  price_display?: string;
 };
 
 const params = new URLSearchParams({
@@ -158,8 +158,8 @@ Example response from the API reference, abridged — real values depend on the 
 {
   "url": "https://www.booking.com/attractions/fr/pre4ksvwxdrd-seine-river-sightseeing-cruise.fr.html",
   "name": "Croisière touristique Paris Seine avec commentaires par Bateaux Parisiens",
-  "image": "https://r-xx.bstatic.com/xdata/images/xphoto/216x216/134464492.webp?k=664cde36f2f9020434de24644142140f0866d6d0f77b907751762acf1a031d61&o=",
-  "price": null,
+  "image": "https://cf.bstatic.com/xdata/images/xphoto/max1200/134464492.webp?k=664cde36f2f9020434de24644142140f0866d6d0f77b907751762acf1a031d61&o=",
+  "price": 18,
   "rating": 8.6,
   "address": null,
   "currency": "EUR",
@@ -167,7 +167,7 @@ Example response from the API reference, abridged — real values depend on the 
   "description": null,
   "review_count": 5962,
   "review_label": "Commentaires",
-  "price_display": null
+  "price_display": "18 €"
 }
 ```
 
@@ -178,7 +178,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `url` | string |  |
 | `name` | string |  |
 | `image` | string |  |
-| `price` | object |  |
+| `price` | integer |  |
 | `rating` | number |  |
 | `address` | object |  |
 | `currency` | string |  |
@@ -186,7 +186,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `description` | object |  |
 | `review_count` | integer |  |
 | `review_label` | string |  |
-| `price_display` | object |  |
+| `price_display` | string |  |
 
 ## Booking Attraction Search API
 
@@ -1008,7 +1008,12 @@ print(json.dumps(data, indent=2, ensure_ascii=False)[:2000])
 type BookingHotelInfo = {
   url?: string;
   name?: string;
-  rooms?: unknown[];
+  rooms?: {
+    beds?: string;
+    name?: string;
+    currency?: string;
+    occupancy?: string;
+  }[];
   images?: string[];
   address?: unknown;
   results?: unknown[];
@@ -1059,7 +1064,14 @@ Example response from the API reference, abridged — real values depend on the 
 {
   "url": "https://www.booking.com/hotel/fr/elysee-montmartre.fr.html",
   "name": "Hotel Elysée Montmartre",
-  "rooms": [],
+  "rooms": [
+    {
+      "beds": "1 lit double",
+      "name": "Chambre Classique",
+      "currency": "EUR",
+      "occupancy": "2 adultes"
+    }
+  ],
   "images": [
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/727407309.jpg?k=e4975a801d56b4506ef15a36f03bfcbce355fd7fd7c1cd03295b9fddb54e1863&o=",
     "https://cf.bstatic.com/xdata/images/hotel/max500/631101901.jpg?k=595529e00ec2f2728cebc83bc5eea707742c355d43c846a6b413502cb2c2ab77&o="
@@ -1089,7 +1101,11 @@ Example response from the API reference, abridged — real values depend on the 
 |---|---|---|
 | `url` | string |  |
 | `name` | string |  |
-| `rooms` | any[] |  |
+| `rooms[]` | object[] |  |
+| `rooms[].beds` | string |  |
+| `rooms[].name` | string |  |
+| `rooms[].currency` | string |  |
+| `rooms[].occupancy` | string |  |
 | `images` | string[] |  |
 | `address` | object |  |
 | `results` | any[] |  |
@@ -1649,9 +1665,9 @@ Use Piloterr from your own language with a typed client:
 - [Jobs Scraper API](https://github.com/piloterr/jobs-scraper)
 - [About You Scraper API](https://github.com/piloterr/aboutyou-scraper)
 - [Action Scraper API](https://github.com/piloterr/action-scraper)
+- [Adidas Scraper API](https://github.com/piloterr/adidas-scraper)
+- [Aeromotors Scraper API](https://github.com/piloterr/aeromotors-scraper)
 - [Aldi Scraper API](https://github.com/piloterr/aldi-scraper)
-- [Alibaba Scraper API](https://github.com/piloterr/alibaba-scraper)
-- [AliExpress Scraper API](https://github.com/piloterr/aliexpress-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
