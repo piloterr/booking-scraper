@@ -180,10 +180,10 @@ Example response from the API reference, abridged — real values depend on the 
 | `image` | string |  |
 | `price` | integer |  |
 | `rating` | number |  |
-| `address` | object |  |
+| `address` | null |  |
 | `currency` | string |  |
-| `duration` | object |  |
-| `description` | object |  |
+| `duration` | null |  |
+| `description` | null |  |
 | `review_count` | integer |  |
 | `review_label` | string |  |
 | `price_display` | string |  |
@@ -325,7 +325,7 @@ Example response from the API reference, abridged — real values depend on the 
 |---|---|---|
 | `results[]` | object[] |  |
 | `results[].url` | string |  |
-| `results[].city` | object |  |
+| `results[].city` | null |  |
 | `results[].name` | string |  |
 | `results[].image` | string |  |
 | `results[].price` | integer |  |
@@ -335,11 +335,11 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].review_label` | string |  |
 | `results[].price_display` | string |  |
 | `pagination` | object |  |
-| `pagination.next` | object |  |
+| `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
-| `pagination.total_pages` | object |  |
-| `pagination.total_results` | object |  |
+| `pagination.total_pages` | null |  |
+| `pagination.total_results` | null |  |
 
 ## Booking Car Search API
 
@@ -471,10 +471,10 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].url` | string |  |
 | `results[].price` | number |  |
 | `results[].currency` | string |  |
-| `results[].supplier` | object |  |
+| `results[].supplier` | null |  |
 | `results[].price_display` | string |  |
 | `pagination` | object |  |
-| `pagination.next` | object |  |
+| `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
 | `pagination.total_pages` | integer |  |
@@ -797,7 +797,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `children[].url` | string |  |
 | `children[].kind` | string |  |
 | `children[].name` | string |  |
-| `children[].hotels_count` | object |  |
+| `children[].hotels_count` | null |  |
 | `pagination` | object |  |
 | `pagination.next` | string |  |
 | `pagination.page` | integer |  |
@@ -946,14 +946,14 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].price` | number |  |
 | `results[].route` | string |  |
 | `results[].stops` | string |  |
-| `results[].airline` | object |  |
+| `results[].airline` | null |  |
 | `results[].currency` | string |  |
-| `results[].duration` | object |  |
-| `results[].arrive_at` | object |  |
+| `results[].duration` | null |  |
+| `results[].arrive_at` | null |  |
 | `results[].depart_at` | string |  |
 | `results[].price_display` | string |  |
 | `pagination` | object |  |
-| `pagination.next` | object |  |
+| `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
 | `pagination.total_pages` | integer |  |
@@ -1107,17 +1107,17 @@ Example response from the API reference, abridged — real values depend on the 
 | `rooms[].currency` | string |  |
 | `rooms[].occupancy` | string |  |
 | `images` | string[] |  |
-| `address` | object |  |
+| `address` | null |  |
 | `results` | any[] |  |
-| `check_in` | object |  |
+| `check_in` | null |  |
 | `currency` | string |  |
 | `hotel_id` | string |  |
 | `latitude` | string |  |
-| `check_out` | object |  |
+| `check_out` | null |  |
 | `longitude` | string |  |
 | `facilities` | string[] |  |
 | `description` | string |  |
-| `review_count` | object |  |
+| `review_count` | null |  |
 | `review_label` | string |  |
 | `review_score` | number |  |
 
@@ -1253,21 +1253,21 @@ Example response from the API reference, abridged — real values depend on the 
 | Field | Type | Description |
 |---|---|---|
 | `results[]` | object[] |  |
-| `results[].date` | object |  |
-| `results[].room` | object |  |
-| `results[].score` | object |  |
-| `results[].title` | object |  |
-| `results[].negative` | object |  |
+| `results[].date` | null |  |
+| `results[].room` | null |  |
+| `results[].score` | null |  |
+| `results[].title` | null |  |
+| `results[].negative` | null |  |
 | `results[].positive` | string |  |
-| `results[].response` | object |  |
+| `results[].response` | null |  |
 | `results[].country_code` | string |  |
 | `results[].traveler_type` | string |  |
 | `pagination` | object |  |
 | `pagination.next` | string |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
-| `pagination.total_pages` | object |  |
-| `pagination.total_results` | object |  |
+| `pagination.total_pages` | null |  |
+| `pagination.total_results` | null |  |
 
 ## Booking Hotel Search API
 
@@ -1447,8 +1447,8 @@ Example response from the API reference, abridged — real values depend on the 
 | `pagination.next` | string |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
-| `pagination.total_pages` | object |  |
-| `pagination.total_results` | object |  |
+| `pagination.total_pages` | null |  |
+| `pagination.total_results` | null |  |
 | `destination` | object |  |
 | `destination.label` | string |  |
 | `destination.dest_id` | string |  |
@@ -1578,7 +1578,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].dest_type` | string |  |
 | `results[].longitude` | number |  |
 | `results[].country_code` | string |  |
-| `results[].hotels_count` | object |  |
+| `results[].hotels_count` | null |  |
 
 ## Code examples in other languages
 
