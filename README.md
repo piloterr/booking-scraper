@@ -19,7 +19,7 @@ The **Piloterr Booking Scraper API** lets you extract public data from Booking a
 - **Booking Hotel Search API** — Search Booking.com stays by city name, or by a city, region, district, landmark, airport or search URL.
 - **Booking Location Search API** — Autocomplete a place name, or a Booking city URL such as https://www.booking.com/city/fr/paris.fr.html.
 
-Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
+Use it for price tracking, review and reputation monitoring, local market research or logistics tracking.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
@@ -1596,11 +1596,11 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 
 ## Practical use cases
 
-- **Price monitoring** — Track prices, promotions and availability over time to react to competitors.
-- **Assortment & catalog tracking** — Follow new products, delisted items and category changes.
-- **Competitor analysis** — Benchmark ranges, brands and positioning across retailers.
-- **Product research** — Spot best-sellers and trends from search results.
-- **Catalog enrichment** — Pull titles, images and attributes into your PIM or marketplace listings.
+- **Price tracking** — Monitor rates and offers over time.
+- **Reputation monitoring** — Track ratings and reviews of venues and competitors.
+- **Local market research** — Map businesses, venues and events by area.
+- **Logistics visibility** — Follow shipments and statuses where available.
+- **Travel products** — Power comparison tools and alerts with structured data.
 
 ## Why Piloterr?
 
@@ -1662,12 +1662,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
-- [Jobs Scraper API](https://github.com/piloterr/jobs-scraper)
-- [About You Scraper API](https://github.com/piloterr/aboutyou-scraper)
-- [Action Scraper API](https://github.com/piloterr/action-scraper)
-- [Adidas Scraper API](https://github.com/piloterr/adidas-scraper)
-- [Aeromotors Scraper API](https://github.com/piloterr/aeromotors-scraper)
-- [Aldi Scraper API](https://github.com/piloterr/aldi-scraper)
+- [AIDA Cruises Scraper API](https://github.com/piloterr/aida-scraper)
+- [Auto Europe Scraper API](https://github.com/piloterr/autoeurope-scraper)
+- [Carnival Cruise Line Scraper API](https://github.com/piloterr/carnival-scraper)
+- [Celebrity Cruises Scraper API](https://github.com/piloterr/celebritycruises-scraper)
+- [Costa Cruises Scraper API](https://github.com/piloterr/costacrociere-scraper)
+- [Despegar Scraper API](https://github.com/piloterr/despegar-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
