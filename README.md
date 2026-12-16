@@ -23,16 +23,16 @@ Use it for price tracking, review and reputation monitoring, local market resear
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Booking Attraction Info API](#booking-attraction-info-api) | `/v2/booking/attraction/info` | 3 | One Booking.com attraction page. |
-| [Booking Attraction Search API](#booking-attraction-search-api) | `/v2/booking/attraction/search` | 3 | Things to do on Booking.com for a city or an attractions search URL. |
-| [Booking Car Search API](#booking-car-search-api) | `/v2/booking/car/search` | 3 | Car rental city rates and suppliers from Booking.com cars pages. |
-| [Booking Countries API](#booking-countries-api) | `/v2/booking/destination/countries` | 3 | Booking.com country index with hotel counts. |
-| [Booking Destination API](#booking-destination-api) | `/v2/booking/destination/info` | 3 | Booking hub for a country, region, city, district, landmark or airport URL. |
-| [Booking Flight Search API](#booking-flight-search-api) | `/v2/booking/flight/search` | 3 | Flight offers for an IATA pair such as PAR-LON, or a Booking flights URL. On an IATA pair, dates are optional. A flights URL is fetched as-is and dates are not applied. |
-| [Booking Hotel Info API](#booking-hotel-info-api) | `/v2/booking/hotel/info` | 3 | Property page |
-| [Booking Hotel Reviews API](#booking-hotel-reviews-api) | `/v2/booking/hotel/reviews` | 3 | Guest comments for a Booking hotel URL. Featured reviews on the property page are used when the review list is not rendered. |
-| [Booking Hotel Search API](#booking-hotel-search-api) | `/v2/booking/hotel/search` | 3 | Search Booking.com stays by city name, or by a city, region, district, landmark, airport or search URL. A hotel page URL belongs on hotel info. |
-| [Booking Location Search API](#booking-location-search-api) | `/v2/booking/location/search` | 3 | Autocomplete a place name, or a Booking city URL such as https |
+| [Booking Attraction Info API](#booking-attraction-info-api) | `/v2/booking/attraction/info` | 300 | One Booking.com attraction page. |
+| [Booking Attraction Search API](#booking-attraction-search-api) | `/v2/booking/attraction/search` | 300 | Things to do on Booking.com for a city or an attractions search URL. |
+| [Booking Car Search API](#booking-car-search-api) | `/v2/booking/car/search` | 300 | Car rental city rates and suppliers from Booking.com cars pages. |
+| [Booking Countries API](#booking-countries-api) | `/v2/booking/destination/countries` | 300 | Booking.com country index with hotel counts. |
+| [Booking Destination API](#booking-destination-api) | `/v2/booking/destination/info` | 300 | Booking hub for a country, region, city, district, landmark or airport URL. |
+| [Booking Flight Search API](#booking-flight-search-api) | `/v2/booking/flight/search` | 300 | Flight offers for an IATA pair such as PAR-LON, or a Booking flights URL. On an IATA pair, dates are optional. A flights URL is fetched as-is and dates are not applied. |
+| [Booking Hotel Info API](#booking-hotel-info-api) | `/v2/booking/hotel/info` | 300 | Property page |
+| [Booking Hotel Reviews API](#booking-hotel-reviews-api) | `/v2/booking/hotel/reviews` | 300 | Guest comments for a Booking hotel URL. Featured reviews on the property page are used when the review list is not rendered. |
+| [Booking Hotel Search API](#booking-hotel-search-api) | `/v2/booking/hotel/search` | 300 | Search Booking.com stays by city name, or by a city, region, district, landmark, airport or search URL. A hotel page URL belongs on hotel info. |
+| [Booking Location Search API](#booking-location-search-api) | `/v2/booking/location/search` | 300 | Autocomplete a place name, or a Booking city URL such as https |
 
 ## Table of contents
 
@@ -73,7 +73,7 @@ pip install requests        # Python
 
 One Booking.com attraction page.
 
-`GET | POST https://api.piloterr.com/v2/booking/attraction/info` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/booking/attraction/info` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -192,7 +192,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Things to do on Booking.com for a city or an attractions search URL.
 
-`GET | POST https://api.piloterr.com/v2/booking/attraction/search` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/booking/attraction/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -345,7 +345,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Car rental city rates and suppliers from Booking.com cars pages.
 
-`GET | POST https://api.piloterr.com/v2/booking/car/search` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/booking/car/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -484,7 +484,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Booking.com country index with hotel counts.
 
-`GET | POST https://api.piloterr.com/v2/booking/destination/countries` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/booking/destination/countries` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -611,7 +611,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Booking hub for a country, region, city, district, landmark or airport URL.
 
-`GET | POST https://api.piloterr.com/v2/booking/destination/info` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/booking/destination/info` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -807,7 +807,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Flight offers for an IATA pair such as PAR-LON, or a Booking flights URL. On an IATA pair, dates are optional. A flights URL is fetched as-is and dates are not applied.
 
-`GET | POST https://api.piloterr.com/v2/booking/flight/search` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/booking/flight/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -963,7 +963,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Property page: description, facilities, coordinates and photos for a Booking hotel URL.
 
-`GET | POST https://api.piloterr.com/v2/booking/hotel/info` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/booking/hotel/info` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -1125,7 +1125,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Guest comments for a Booking hotel URL. Featured reviews on the property page are used when the review list is not rendered.
 
-`GET | POST https://api.piloterr.com/v2/booking/hotel/reviews` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/booking/hotel/reviews` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -1273,7 +1273,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Booking.com stays by city name, or by a city, region, district, landmark, airport or search URL. A hotel page URL belongs on hotel info.
 
-`GET | POST https://api.piloterr.com/v2/booking/hotel/search` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/booking/hotel/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -1458,7 +1458,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Autocomplete a place name, or a Booking city URL such as https://www.booking.com/city/fr/paris.fr.html. The URL is read as the place name. return_page_source is not supported and returns 400.
 
-`GET | POST https://api.piloterr.com/v2/booking/location/search` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/booking/location/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -1622,7 +1622,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/booking/attraction/info` **3**, `/v2/booking/attraction/search` **3**, `/v2/booking/car/search` **3**, `/v2/booking/destination/countries` **3**, `/v2/booking/destination/info` **3**, `/v2/booking/flight/search` **3**, `/v2/booking/hotel/info` **3**, `/v2/booking/hotel/reviews` **3**, `/v2/booking/hotel/search` **3**, `/v2/booking/location/search` **3**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/booking/attraction/info` **300**, `/v2/booking/attraction/search` **300**, `/v2/booking/car/search` **300**, `/v2/booking/destination/countries` **300**, `/v2/booking/destination/info` **300**, `/v2/booking/flight/search` **300**, `/v2/booking/hotel/info` **300**, `/v2/booking/hotel/reviews` **300**, `/v2/booking/hotel/search` **300**, `/v2/booking/location/search` **300**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Booking API return?
 
