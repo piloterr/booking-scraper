@@ -1,4 +1,4 @@
-// Booking Destination API – Node.js example (Node 18+, native fetch, ES module)
+// Booking Destination Info API – Node.js example (Node 18+, native fetch, ES module)
 // Usage: PILOTERR_API_KEY=your-key node destination_info.mjs
 
 const params = new URLSearchParams({

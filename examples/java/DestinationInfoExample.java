@@ -1,4 +1,4 @@
-// Booking Destination API – Java example (Java 11+)
+// Booking Destination Info API – Java example (Java 11+)
 // Usage: PILOTERR_API_KEY=your-key java DestinationInfoExample.java
 import java.net.URI;
 import java.net.URLEncoder;

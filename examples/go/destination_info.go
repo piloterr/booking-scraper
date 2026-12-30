@@ -1,4 +1,4 @@
-// Booking Destination API – Go example
+// Booking Destination Info API – Go example
 // Usage: PILOTERR_API_KEY=your-key go run destination_info.go
 package main
 

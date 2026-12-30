@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node hotel_search.mjs
 
 const params = new URLSearchParams({
-  "query": "Paris",
+  "query": "Lisbon",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/booking/hotel/search?${params}`, {

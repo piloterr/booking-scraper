@@ -1,38 +1,38 @@
 <p align="center">
-  <a href="https://www.piloterr.com"><img src="images/banner.png" alt="Booking Scraper API by Piloterr – scrape Booking data as JSON" width="100%"></a>
+  <a href="https://www.piloterr.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=booking-scraper"><img src="images/banner.png" alt="Booking Scraper API by Piloterr – scrape Booking data as JSON" width="100%"></a>
 </p>
 
 # Booking Scraper API
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/Piloterr-Get%20a%20free%20API%20key-111827)](https://app.piloterr.com) [![API docs](https://img.shields.io/badge/Docs-OpenAPI-0EA5E9)](https://app.piloterr.com/openapi) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/Piloterr-Get%20a%20free%20API%20key-111827)](https://app.piloterr.com/register?utm_source=github&utm_medium=referral&utm_campaign=booking-scraper) [![API docs](https://img.shields.io/badge/Docs-OpenAPI-0EA5E9)](https://app.piloterr.com/openapi) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **Piloterr Booking Scraper API** lets you extract public data from Booking as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Booking Attraction Info API** — One Booking.com attraction page.
-- **Booking Attraction Search API** — Things to do on Booking.com for a city or an attractions search URL.
-- **Booking Car Search API** — Car rental city rates and suppliers from Booking.com cars pages.
-- **Booking Countries API** — Booking.com country index with hotel counts.
-- **Booking Destination API** — Booking hub for a country, region, city, district, landmark or airport URL.
-- **Booking Flight Search API** — Flight offers for an IATA pair such as PAR-LON, or a Booking flights URL.
-- **Booking Hotel Info API** — Property page: description, facilities, coordinates and photos for a Booking hotel URL.
-- **Booking Hotel Reviews API** — Guest comments for a Booking hotel URL.
-- **Booking Hotel Search API** — Search Booking.com stays by city name, or by a city, region, district, landmark, airport or search URL.
-- **Booking Location Search API** — Autocomplete a place name, or a Booking city URL such as https://www.booking.com/city/fr/paris.fr.html.
+- **Booking Attraction Info API** — Read one Booking.com attraction page and get the activity's title, description, starting price, guest rating, review count, image and address.
+- **Booking Attraction Search API** — Search the things to do Booking.com sells in a city — tours, museums, cruises — and get each activity's name, URL, starting price, rating and image.
+- **Booking Car Search API** — Average daily car rental rates from Booking.com for a city or a cars page URL: place label, price, printed price line and the cars page link.
+- **Booking Countries API** — List the countries Booking.com covers, with each country name, two-letter code, hub URL and property count, in the language you choose.
+- **Booking Destination Info API** — Read a Booking.com destination hub (country, region, city, district, landmark, airport) and get its title, property count, child hubs and hotel cards.
+- **Booking Flight Search API** — Flight offers from Booking.com: give two airport codes such as PAR-LON, or a flights page URL, and get prices, dates, stops and the offer link.
+- **Booking Hotel Info API** — Read one Booking.com property page as JSON: description, facilities, photos, coordinates, guest score and room rates, for given dates and guests.
+- **Booking Hotel Reviews API** — Read the guest reviews of one Booking.com property, ten per page: score, title, positive and negative comments, date and traveller type, from its URL.
+- **Booking Hotel Search API** — Search Booking.com stays by place name or page URL and get one page of property cards with price, guest score, stars and address, for given dates and guests.
+- **Booking Location Search API** — Turn a place name, or a Booking page URL, into Booking's own destination suggestions: up to five places with id, type, label and coordinates.
 
 Use it for price tracking, review and reputation monitoring, local market research or logistics tracking.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Booking Attraction Info API](#booking-attraction-info-api) | `/v2/booking/attraction/info` | 300 | One Booking.com attraction page. |
-| [Booking Attraction Search API](#booking-attraction-search-api) | `/v2/booking/attraction/search` | 300 | Things to do on Booking.com for a city or an attractions search URL. |
-| [Booking Car Search API](#booking-car-search-api) | `/v2/booking/car/search` | 300 | Car rental city rates and suppliers from Booking.com cars pages. |
-| [Booking Countries API](#booking-countries-api) | `/v2/booking/destination/countries` | 300 | Booking.com country index with hotel counts. |
-| [Booking Destination API](#booking-destination-api) | `/v2/booking/destination/info` | 300 | Booking hub for a country, region, city, district, landmark or airport URL. |
-| [Booking Flight Search API](#booking-flight-search-api) | `/v2/booking/flight/search` | 300 | Flight offers for an IATA pair such as PAR-LON, or a Booking flights URL. On an IATA pair, dates are optional. A flights URL is fetched as-is and dates are not applied. |
-| [Booking Hotel Info API](#booking-hotel-info-api) | `/v2/booking/hotel/info` | 300 | Property page |
-| [Booking Hotel Reviews API](#booking-hotel-reviews-api) | `/v2/booking/hotel/reviews` | 300 | Guest comments for a Booking hotel URL. Featured reviews on the property page are used when the review list is not rendered. |
-| [Booking Hotel Search API](#booking-hotel-search-api) | `/v2/booking/hotel/search` | 300 | Search Booking.com stays by city name, or by a city, region, district, landmark, airport or search URL. A hotel page URL belongs on hotel info. |
-| [Booking Location Search API](#booking-location-search-api) | `/v2/booking/location/search` | 300 | Autocomplete a place name, or a Booking city URL such as https |
+| [Booking Attraction Info API](#booking-attraction-info-api) | `/v2/booking/attraction/info` | 300 | Read one Booking.com attraction page and get the activity's title, description, starting price, guest rating, review count, image and address. |
+| [Booking Attraction Search API](#booking-attraction-search-api) | `/v2/booking/attraction/search` | 300 | Search the things to do Booking.com sells in a city — tours, museums, cruises — and get each activity's name, URL, starting price, rating and image. |
+| [Booking Car Search API](#booking-car-search-api) | `/v2/booking/car/search` | 300 | Average daily car rental rates from Booking.com for a city or a cars page URL |
+| [Booking Countries API](#booking-countries-api) | `/v2/booking/destination/countries` | 300 | List the countries Booking.com covers, with each country name, two-letter code, hub URL and property count, in the language you choose. |
+| [Booking Destination Info API](#booking-destination-info-api) | `/v2/booking/destination/info` | 300 | Read a Booking.com destination hub (country, region, city, district, landmark, airport) and get its title, property count, child hubs and hotel cards. |
+| [Booking Flight Search API](#booking-flight-search-api) | `/v2/booking/flight/search` | 300 | Flight offers from Booking.com |
+| [Booking Hotel Info API](#booking-hotel-info-api) | `/v2/booking/hotel/info` | 300 | Read one Booking.com property page as JSON |
+| [Booking Hotel Reviews API](#booking-hotel-reviews-api) | `/v2/booking/hotel/reviews` | 300 | Read the guest reviews of one Booking.com property, ten per page |
+| [Booking Hotel Search API](#booking-hotel-search-api) | `/v2/booking/hotel/search` | 300 | Search Booking.com stays by place name or page URL and get one page of property cards with price, guest score, stars and address, for given dates and guests. |
+| [Booking Location Search API](#booking-location-search-api) | `/v2/booking/location/search` | 300 | Turn a place name, or a Booking page URL, into Booking's own destination suggestions |
 
 ## Table of contents
 
@@ -41,7 +41,7 @@ Use it for price tracking, review and reputation monitoring, local market resear
 - [Booking Attraction Search API](#booking-attraction-search-api)
 - [Booking Car Search API](#booking-car-search-api)
 - [Booking Countries API](#booking-countries-api)
-- [Booking Destination API](#booking-destination-api)
+- [Booking Destination Info API](#booking-destination-info-api)
 - [Booking Flight Search API](#booking-flight-search-api)
 - [Booking Hotel Info API](#booking-hotel-info-api)
 - [Booking Hotel Reviews API](#booking-hotel-reviews-api)
@@ -57,7 +57,7 @@ Use it for price tracking, review and reputation monitoring, local market resear
 
 ## How it works
 
-1. **Create a free Piloterr account** and copy your API key from the [dashboard](https://app.piloterr.com).
+1. **Create a free Piloterr account** and copy your API key from the [dashboard](https://app.piloterr.com/register?utm_source=github&utm_medium=referral&utm_campaign=booking-scraper).
 2. **Send a `GET` (or `POST`) request** to `https://api.piloterr.com/v2/...` with the header `x-api-key: YOUR_API_KEY`.
 3. **Receive structured JSON** — Piloterr handles rendering, proxies, retries and parsing.
 
@@ -71,7 +71,7 @@ pip install requests        # Python
 
 ## Booking Attraction Info API
 
-One Booking.com attraction page.
+Read one Booking.com attraction page and get the activity's title, description, starting price, guest rating, review count, image and address.
 
 `GET | POST https://api.piloterr.com/v2/booking/attraction/info` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -80,10 +80,10 @@ One Booking.com attraction page.
 | Parameter | Type | Required | Description |
 |---|---|---|---|
 | `query` | string | ✅ | Required. Attraction URL under /attractions/, not a search-results URL. |
-| `language` | string | — | Optional. Default en-gb. |
-| `currency` | string | — | Optional. Default USD. |
-| `country` | string | — | Optional. Two-letter market code. The value sent is the code, for example ar. It does not change the proxy. Booking sets the cookie explicit_language_preference and the Accept-Language header. If language is empty, this … |
-| `return_page_source` | boolean | — | Optional. Default false. true returns {"result": html} instead of JSON. A Chrome, Brave, or Internet Explorer proxy error is still HTTP 500, and that error page is not returned. |
+| `language` | string | — | Optional, default en-gb. The page is fetched exactly at the URL you pass: a page ending in .fr.html comes back in French. This parameter does not change the fetched page. An unknown value returns 400. |
+| `currency` | string | — | Optional. Three-letter ISO 4217 code, default USD. It labels the parsed price; it does not change the price Booking renders. Pass the currency the page shows, EUR on the French attraction pages. Any other format returns … |
+| `country` | string | — | Optional. Two-letter market code, such as de or ar. Booking receives a language cookie and the Accept-Language header for that market; the fetched URL is not rewritten. It does not change the exit IP. Any other code retu… |
+| `return_page_source` | boolean | — | Optional. Default false. true returns the raw HTML of the attraction page as {"result": html} instead of the parsed JSON. |
 
 ### Python example
 
@@ -115,13 +115,12 @@ type BookingAttractionInfo = {
   image?: string;
   price?: number;
   rating?: number;
-  address?: unknown;
   currency?: string;
-  duration?: unknown;
-  description?: unknown;
   review_count?: number;
   review_label?: string;
   price_display?: string;
+  description?: string;
+  address?: string;
 };
 
 const params = new URLSearchParams({
@@ -161,10 +160,7 @@ Example response from the API reference, abridged — real values depend on the 
   "image": "https://cf.bstatic.com/xdata/images/xphoto/max1200/134464492.webp?k=664cde36f2f9020434de24644142140f0866d6d0f77b907751762acf1a031d61&o=",
   "price": 18,
   "rating": 8.6,
-  "address": null,
   "currency": "EUR",
-  "duration": null,
-  "description": null,
   "review_count": 5962,
   "review_label": "Commentaires",
   "price_display": "18 €"
@@ -175,22 +171,21 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `url` | string |  |
-| `name` | string |  |
-| `image` | string |  |
-| `price` | integer |  |
-| `rating` | number |  |
-| `address` | null |  |
-| `currency` | string |  |
-| `duration` | null |  |
-| `description` | null |  |
-| `review_count` | integer |  |
-| `review_label` | string |  |
-| `price_display` | string |  |
+| `url` | string | The attraction URL as fetched. |
+| `name` | string | Title of the attraction page (its heading). |
+| `image` | string | First real picture on the page; Booking's flag and design assets are skipped. |
+| `price` | integer | Starting price as a number, from the printed price or, when the page shows none, from the structured data of the page. |
+| `rating` | number | Guest rating of the activity, out of 10. |
+| `currency` | string | Currency code of the price: the code you passed, or the one carried by the structured data. |
+| `review_count` | integer | Number of guest reviews. |
+| `review_label` | string | The word Booking prints next to the rating, such as the French word for reviews. |
+| `price_display` | string | The price as printed, or a compact form built from the structured data. |
+| `description` | string | Description published on the page, when the page carries one. |
+| `address` | string | Address of the activity, when the page shows one. |
 
 ## Booking Attraction Search API
 
-Things to do on Booking.com for a city or an attractions search URL.
+Search the things to do Booking.com sells in a city — tours, museums, cruises — and get each activity's name, URL, starting price, rating and image.
 
 `GET | POST https://api.piloterr.com/v2/booking/attraction/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -199,11 +194,11 @@ Things to do on Booking.com for a city or an attractions search URL.
 | Parameter | Type | Required | Description |
 |---|---|---|---|
 | `query` | string | ✅ | Required. City name or attractions search URL. |
-| `language` | string | — | Optional. Default en-gb. |
-| `currency` | string | — | Optional. Default USD. |
-| `page` | number | — | Optional. Default 1. |
-| `country` | string | — | Optional. Two-letter market code. The value sent is the code, for example ar. It does not change the proxy. Booking sets the cookie explicit_language_preference and the Accept-Language header. If language is empty, this … |
-| `return_page_source` | boolean | — | Optional. Default false. true returns {"result": html} instead of JSON. A Chrome, Brave, or Internet Explorer proxy error is still HTTP 500, and that error page is not returned. |
+| `language` | string | — | Optional, default en-gb. With a city name in query it sets the locale of the search page that is fetched. With a full URL the page is fetched exactly at that URL. An unknown value returns 400. |
+| `currency` | string | — | Optional. Three-letter ISO 4217 code, default USD. It labels the parsed price; it does not change the prices Booking renders. Pass the currency the page shows, EUR on the French attractions pages, so price and currency m… |
+| `page` | number | — | Optional. Page of the card list, 25 cards per page. Default 1. Above 1, the search page is fetched with an offset parameter. |
+| `country` | string | — | Optional. Two-letter market code, such as de or ar. Booking receives a language cookie and the Accept-Language header for that market; the fetched URL is not rewritten. It does not change the exit IP. Any other code retu… |
+| `return_page_source` | boolean | — | Optional. Default false. true returns the raw HTML of the search page as {"result": html} instead of the parsed JSON. |
 
 ### Python example
 
@@ -232,7 +227,6 @@ print(json.dumps(data, indent=2, ensure_ascii=False)[:2000])
 type BookingAttractionSearch = {
   results?: {
     url?: string;
-    city?: unknown;
     name?: string;
     image?: string;
     price?: number;
@@ -286,7 +280,6 @@ Example response from the API reference, abridged — real values depend on the 
   "results": [
     {
       "url": "https://www.booking.com/attractions/fr/pre4ksvwxdrd-seine-river-sightseeing-cruise.fr.html",
-      "city": null,
       "name": "Croisière touristique Paris Seine avec commentaires par Bateaux Parisiens",
       "image": "https://r-xx.bstatic.com/xdata/images/xphoto/216x216/134464492.webp?k=664cde36f2f9020434de24644142140f0866d6d0f77b907751762acf1a031d61&o=",
       "price": 18,
@@ -298,7 +291,6 @@ Example response from the API reference, abridged — real values depend on the 
     },
     {
       "url": "https://www.booking.com/attractions/fr/prjyfitkuhfz-one-day-admission-to-disneylandr-paris.fr.html",
-      "city": null,
       "name": "Billets d’entrée pour les parcs Disneyland® Paris",
       "image": "https://r-xx.bstatic.com/xdata/images/xphoto/216x216/322563497.webp?k=bfbb4511f27ba497091230f512094ad57b7615282a051ab85fa65423ed27bbb8&o=",
       "price": 54,
@@ -323,9 +315,8 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `results[]` | object[] |  |
+| `results[]` | object[] | Attraction cards on the requested page: name, url, price and price_display (the starting price printed on the card), currency, rating, review_label, review_coun |
 | `results[].url` | string |  |
-| `results[].city` | null |  |
 | `results[].name` | string |  |
 | `results[].image` | string |  |
 | `results[].price` | integer |  |
@@ -334,7 +325,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].review_count` | integer |  |
 | `results[].review_label` | string |  |
 | `results[].price_display` | string |  |
-| `pagination` | object |  |
+| `pagination` | object | Paging of the card list: page, per_page, total_results and total_pages (always null on this endpoint), and next, the Booking.com URL of the next slice when the  |
 | `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
@@ -343,7 +334,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Booking Car Search API
 
-Car rental city rates and suppliers from Booking.com cars pages.
+Average daily car rental rates from Booking.com for a city or a cars page URL: place label, price, printed price line and the cars page link.
 
 `GET | POST https://api.piloterr.com/v2/booking/car/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -351,14 +342,14 @@ Car rental city rates and suppliers from Booking.com cars pages.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | Required. City name or a Booking cars URL. The value sent is the city or the page URL. |
-| `pick_up` | string | — | Optional. Send only together with drop_off. |
-| `drop_off` | string | — | Optional. Required only when pick_up is set, and it must be after pick_up. |
-| `language` | string | — | Optional. Default en-gb. |
-| `currency` | string | — | Optional. Default USD. |
-| `page` | number | — | Optional. Default 1. |
-| `country` | string | — | Optional. Two-letter market code. The value sent is the code, for example ar. It does not change the proxy. Booking sets the cookie explicit_language_preference and the Accept-Language header. If language is empty, this … |
-| `return_page_source` | boolean | — | Optional. Default false. true returns {"result": html} instead of JSON. A Chrome, Brave, or Internet Explorer proxy error is still HTTP 500, and that error page is not returned. |
+| `query` | string | ✅ | Required. A city name, or the URL of a Booking cars page — a page under /cars/ or on the Booking cars host. With a city name the Booking cars index is read and the rows mentioning that city are kept. An empty value, a UR… |
+| `pick_up` | string | — | Optional. Pick-up date, YYYY-MM-DD. Send it only together with drop_off; both are passed to Booking as the rental dates. |
+| `drop_off` | string | — | Optional. Drop-off date, YYYY-MM-DD. Required when pick_up is set, and it must be after pick_up. |
+| `language` | string | — | Optional, default en-gb. With a city name it sets the locale of the cars index that is fetched. With a full URL the page is fetched exactly at that URL. An unknown value returns 400. |
+| `currency` | string | — | Optional. Three-letter ISO 4217 code, default USD. With a city name it is sent to Booking as the selected currency; it also labels the parsed prices. Any other format returns 400. |
+| `page` | number | — | Optional. Page of the row list, 25 rows per page. Default 1. |
+| `country` | string | — | Optional. Two-letter market code, such as de or ar. Booking receives a language cookie and the Accept-Language header for that market; the fetched URL is not rewritten. It does not change the exit IP. Any other code retu… |
+| `return_page_source` | boolean | — | Optional. Default false. true returns the raw HTML of the cars page as {"result": html} instead of the parsed JSON. |
 
 ### Python example
 
@@ -390,7 +381,6 @@ type BookingCarSearch = {
     url?: string;
     price?: number;
     currency?: string;
-    supplier?: unknown;
     price_display?: string;
   }[];
   pagination?: {
@@ -440,7 +430,6 @@ Example response from the API reference, abridged — real values depend on the 
       "url": "https://www.booking.com/cars/city/fr/paris.fr.html",
       "price": 67.41,
       "currency": "EUR",
-      "supplier": null,
       "price_display": "Paris 307 agences de location de voitures Tarif moyen par jour : € 67,41"
     },
     {
@@ -448,7 +437,6 @@ Example response from the API reference, abridged — real values depend on the 
       "url": "https://www.booking.com/cars/airport/fr/cdg.fr.html",
       "price": 65.64,
       "currency": "EUR",
-      "supplier": null,
       "price_display": "Aéroport de Paris - Roissy - Charles-de-Gaulle 99 agences de location de voitures Tarif moyen par jour : € 65,64"
     }
   ],
@@ -466,14 +454,13 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `results[]` | object[] |  |
+| `results[]` | object[] | Car rows on the fetched page. From the place rows: car (the place or vehicle label), price (the average daily amount printed), price_display (the full printed l |
 | `results[].car` | string |  |
 | `results[].url` | string |  |
 | `results[].price` | number |  |
 | `results[].currency` | string |  |
-| `results[].supplier` | null |  |
 | `results[].price_display` | string |  |
-| `pagination` | object |  |
+| `pagination` | object | Paging of the row list: page, per_page, total_results, total_pages, and next, the Booking URL of the next slice when more rows exist. |
 | `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
@@ -482,7 +469,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Booking Countries API
 
-Booking.com country index with hotel counts.
+List the countries Booking.com covers, with each country name, two-letter code, hub URL and property count, in the language you choose.
 
 `GET | POST https://api.piloterr.com/v2/booking/destination/countries` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -490,10 +477,10 @@ Booking.com country index with hotel counts.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `language` | string | — | Optional. Default en-gb. |
-| `page` | number | — | Optional. Default 1. |
-| `country` | string | — | Optional. Two-letter market code. The value sent is the code, for example ar. It does not change the proxy. Booking sets the cookie explicit_language_preference and the Accept-Language header. If language is empty, this … |
-| `return_page_source` | boolean | — | Optional. Default false. true returns {"result": html} instead of JSON. A Chrome, Brave, or Internet Explorer proxy error is still HTTP 500, and that error page is not returned. |
+| `language` | string | — | Optional. Booking locale for the page copy and the country names, default en-gb. An unknown value returns 400. |
+| `page` | number | — | Optional. Page of the index to return, 25 countries per page. Default 1. |
+| `country` | string | — | Optional. Two-letter market code, such as de or ar. When language is empty, it also sets the page language. It does not change the exit IP. Any other code returns 400. |
+| `return_page_source` | boolean | — | Optional. Default false. true returns the raw HTML of the country index as {"result": html} instead of the parsed JSON. |
 
 ### Python example
 
@@ -595,21 +582,21 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `results[]` | object[] |  |
+| `results[]` | object[] | Countries on the current page. Each item has name (country name in the requested language), country_code (two-letter code), url (Booking.com hub URL of the coun |
 | `results[].url` | string |  |
 | `results[].name` | string |  |
 | `results[].country_code` | string |  |
 | `results[].hotels_count` | integer |  |
-| `pagination` | object |  |
+| `pagination` | object | Paging block: page (current page number), per_page (25), total_results (countries on the fetched index), total_pages (last page number), next (Booking.com URL o |
 | `pagination.next` | string |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
 | `pagination.total_pages` | integer |  |
 | `pagination.total_results` | integer |  |
 
-## Booking Destination API
+## Booking Destination Info API
 
-Booking hub for a country, region, city, district, landmark or airport URL.
+Read a Booking.com destination hub (country, region, city, district, landmark, airport) and get its title, property count, child hubs and hotel cards.
 
 `GET | POST https://api.piloterr.com/v2/booking/destination/info` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -618,10 +605,10 @@ Booking hub for a country, region, city, district, landmark or airport URL.
 | Parameter | Type | Required | Description |
 |---|---|---|---|
 | `query` | string | ✅ | Required. Country, region, city, district, landmark or airport URL. |
-| `language` | string | — | Optional. Default en-gb. |
-| `page` | number | — | Optional. Default 1. |
-| `country` | string | — | Optional. Two-letter market code. The value sent is the code, for example ar. It does not change the proxy. Booking sets the cookie explicit_language_preference and the Accept-Language header. If language is empty, this … |
-| `return_page_source` | boolean | — | Optional. Default false. true returns {"result": html} instead of JSON. A Chrome, Brave, or Internet Explorer proxy error is still HTTP 500, and that error page is not returned. |
+| `language` | string | — | Optional, default en-gb. An unknown value returns 400. The hub is fetched exactly at the URL you pass: a page ending in .fr.html comes back in French. This parameter does not change the fetched page. |
+| `page` | number | — | Optional. Page of the property cards on the hub, 25 cards per page. Default 1. Above 1, the hub URL is fetched with an offset parameter. |
+| `country` | string | — | Optional. Two-letter market code, such as de or ar. Booking receives a language cookie and the Accept-Language header for that market; the hub URL is not rewritten. It does not change the exit IP. Any other code returns … |
+| `return_page_source` | boolean | — | Optional. Default false. true returns the raw HTML of the hub page as {"result": html} instead of the parsed JSON. |
 
 ### Python example
 
@@ -647,7 +634,7 @@ print(json.dumps(data, indent=2, ensure_ascii=False)[:2000])
 ### TypeScript example
 
 ```typescript
-type BookingDestination = {
+type BookingDestinationInfo = {
   url?: string;
   kind?: string;
   name?: string;
@@ -691,7 +678,7 @@ const response = await fetch(`https://api.piloterr.com/v2/booking/destination/in
 });
 if (!response.ok) throw new Error(`Piloterr error ${response.status}: ${await response.text()}`);
 
-const data = (await response.json()) as BookingDestination;
+const data = (await response.json()) as BookingDestinationInfo;
 
 console.log(JSON.stringify(data, null, 2).slice(0, 2000));
 ```
@@ -777,10 +764,10 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `url` | string |  |
-| `kind` | string |  |
-| `name` | string |  |
-| `results[]` | object[] |  |
+| `url` | string | The hub URL as fetched, without its fragment. |
+| `kind` | string | Kind of hub read from the URL path: country, region, city, district, landmark or airport. |
+| `name` | string | Title of the hub page (its heading), often a search sentence such as the Paris city heading. |
+| `results[]` | object[] | Property cards rendered on the hub: name, url, hotel_id, stars, review_score, review_count, review_label, price, price_display, currency, address, image. |
 | `results[].url` | string |  |
 | `results[].name` | string |  |
 | `results[].image` | string |  |
@@ -793,19 +780,19 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].review_label` | string |  |
 | `results[].review_score` | number |  |
 | `results[].price_display` | string |  |
-| `children[]` | object[] |  |
+| `children[]` | object[] | Other hubs linked on the page, up to 40: name, kind, url, and hotels_count when the link text carries one. A city links to its region and country, a region to i |
 | `children[].url` | string |  |
 | `children[].kind` | string |  |
 | `children[].name` | string |  |
 | `children[].hotels_count` | null |  |
-| `pagination` | object |  |
+| `pagination` | object | Paging of the property cards: page, per_page, total_results and total_pages (null when the hub heading shows no count), and next, the Booking.com URL of the nex |
 | `pagination.next` | string |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
 
 ## Booking Flight Search API
 
-Flight offers for an IATA pair such as PAR-LON, or a Booking flights URL. On an IATA pair, dates are optional. A flights URL is fetched as-is and dates are not applied.
+Flight offers from Booking.com: give two airport codes such as PAR-LON, or a flights page URL, and get prices, dates, stops and the offer link.
 
 `GET | POST https://api.piloterr.com/v2/booking/flight/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -813,15 +800,15 @@ Flight offers for an IATA pair such as PAR-LON, or a Booking flights URL. On an 
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | Required. IATA pair, or a Booking flights URL. The value sent is the code or the page URL, not an API URL. |
-| `depart` | string | — | Optional. YYYY-MM-DD. Omit it: the route page still returns fares. If both dates are set, return_date must be after depart. |
-| `return_date` | string | — | Optional. YYYY-MM-DD. Omit it for the route fares or a one-way hint. Must be after depart when both are set. |
-| `adults` | number | — | Optional. Default 1. |
-| `language` | string | — | Optional. Default en-gb. |
-| `currency` | string | — | Optional. Default USD. |
-| `page` | number | — | Optional. Default 1. |
-| `country` | string | — | Optional. Two-letter market code. The value sent is the code, for example ar. It does not change the proxy. Booking sets the cookie explicit_language_preference and the Accept-Language header. If language is empty, this … |
-| `return_page_source` | boolean | — | Optional. Default false. true returns {"result": html} instead of JSON. A Chrome, Brave, or Internet Explorer proxy error is still HTTP 500, and that error page is not returned. |
+| `query` | string | ✅ | Required. IATA pair ORIGIN-DESTINATION of two 3-letter codes, or the full URL of a Booking flights page. With a URL the page is fetched as it is and the other parameters are not applied. Any other format, or a URL outsid… |
+| `depart` | string | — | Optional. Departure date, YYYY-MM-DD. On an IATA pair, omit it to read the route page and its fares across date ranges. If both dates are set, return_date must be after depart. |
+| `return_date` | string | — | Optional. Return date, YYYY-MM-DD. Set it for a round trip, omit it for one way. Must be after depart when both are set. |
+| `adults` | number | — | Optional. Number of adults, default 1. Zero, negative or non-integer values return 400. |
+| `language` | string | — | Optional, default en-gb. It sets the locale of the route page fetched for an IATA pair. An unknown value returns 400. |
+| `currency` | string | — | Optional. Three-letter ISO 4217 code, default USD. It labels the parsed prices and is sent as the selected currency on the dated search page. Pass the currency the page renders, EUR on the French route pages. Any other f… |
+| `page` | number | — | Optional. Page of the fare list, 25 cards per page. Default 1. |
+| `country` | string | — | Optional. Two-letter market code, such as de or ar. Booking receives a language cookie and the Accept-Language header for that market; the fetched URL is not rewritten. It does not change the exit IP. Any other code retu… |
+| `return_page_source` | boolean | — | Optional. Default false. true returns the raw HTML of the flights page as {"result": html} instead of the parsed JSON. |
 
 ### Python example
 
@@ -848,25 +835,8 @@ print(json.dumps(data, indent=2, ensure_ascii=False)[:2000])
 
 ```typescript
 type BookingFlightSearch = {
-  results?: {
-    url?: string;
-    price?: number;
-    route?: string;
-    stops?: string;
-    airline?: unknown;
-    currency?: string;
-    duration?: unknown;
-    arrive_at?: unknown;
-    depart_at?: string;
-    price_display?: string;
-  }[];
-  pagination?: {
-    next?: unknown;
-    page?: number;
-    per_page?: number;
-    total_pages?: number;
-    total_results?: number;
-  };
+  results?: Record<string, unknown>[];
+  pagination?: Record<string, unknown>;
 };
 
 const params = new URLSearchParams({
@@ -897,43 +867,14 @@ Content-Type: application/json
 
 ### Output example
 
-Example response from the API reference, abridged — real values depend on the page you scrape.
+Response shape with placeholder values — field names follow the API reference.
 
 ```json
 {
   "results": [
-    {
-      "url": "https://flights.booking.com/flights/PAR-LON/",
-      "price": 83.84,
-      "route": "PAR Paris LON London",
-      "stops": "Aller-retour Classe économique 1 passager",
-      "airline": null,
-      "currency": "EUR",
-      "duration": null,
-      "arrive_at": null,
-      "depart_at": "sam. 14 nov. - mer. 18 nov.",
-      "price_display": "sam. 14 nov. - mer. 18 nov. € 83,84"
-    },
-    {
-      "url": "https://flights.booking.com/flights/PAR-LON/",
-      "price": 84.74,
-      "route": "PAR Paris LON London",
-      "stops": "Aller-retour Classe économique 1 passager",
-      "airline": null,
-      "currency": "EUR",
-      "duration": null,
-      "arrive_at": null,
-      "depart_at": "sam. 21 nov. - mer. 25 nov.",
-      "price_display": "sam. 21 nov. - mer. 25 nov. € 84,74"
-    }
+    {}
   ],
-  "pagination": {
-    "next": null,
-    "page": 1,
-    "per_page": 25,
-    "total_pages": 1,
-    "total_results": 3
-  }
+  "pagination": {}
 }
 ```
 
@@ -941,27 +882,12 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `results[]` | object[] |  |
-| `results[].url` | string |  |
-| `results[].price` | number |  |
-| `results[].route` | string |  |
-| `results[].stops` | string |  |
-| `results[].airline` | null |  |
-| `results[].currency` | string |  |
-| `results[].duration` | null |  |
-| `results[].arrive_at` | null |  |
-| `results[].depart_at` | string |  |
-| `results[].price_display` | string |  |
-| `pagination` | object |  |
-| `pagination.next` | null |  |
-| `pagination.page` | integer |  |
-| `pagination.per_page` | integer |  |
-| `pagination.total_pages` | integer |  |
-| `pagination.total_results` | integer |  |
+| `results` | object[] | Fare cards on the fetched page. From the route fare page: price, price_display, currency, depart_at (the printed date range), stops, url, route; a field the car |
+| `pagination` | object | Paging of the fare list: page, per_page, total_results, total_pages, and next, the Booking URL of the next slice when more cards exist. |
 
 ## Booking Hotel Info API
 
-Property page: description, facilities, coordinates and photos for a Booking hotel URL.
+Read one Booking.com property page as JSON: description, facilities, photos, coordinates, guest score and room rates, for given dates and guests.
 
 `GET | POST https://api.piloterr.com/v2/booking/hotel/info` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -969,17 +895,17 @@ Property page: description, facilities, coordinates and photos for a Booking hot
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | Required. Full https://www.booking.com/hotel/{country}/{slug} URL. |
-| `country` | string | — | Optional. Two-letter market code. The value sent is the code, for example ar. It does not change the proxy. Booking sets the cookie explicit_language_preference and the Accept-Language header. If language is empty, this … |
-| `return_page_source` | boolean | — | Optional. Default false. true returns {"result": html} instead of JSON. A Chrome, Brave, or Internet Explorer proxy error is still HTTP 500, and that error page is not returned. |
-| `check_in` | string | — | Optional. Send only together with check_out. |
-| `check_out` | string | — | Optional. Required only when check_in is set. |
-| `adults` | number | — | Optional. Default 2. |
-| `children` | number | — | Optional. Default 0. |
-| `children_ages` | string | — | Optional. |
-| `rooms` | number | — | Optional. Default 1. |
-| `language` | string | — | Optional. Default en-gb. |
-| `currency` | string | — | Optional. Default USD. |
+| `query` | string | ✅ | Full URL of a property page on booking.com whose path contains /hotel/. A plain name, another domain, or a search-results, city or review-list URL returns 400. The url values returned by hotel search fit as they are. |
+| `country` | string | — | Two-letter market code that sets the page language when language is empty: the description and the room names then come in that market's language, even for a URL ending in .fr.html — pl gives Polish, ar gives Argentine S… |
+| `return_page_source` | boolean | — | Default false. With true the answer is the raw HTML of the page in a result field, instead of the parsed JSON. |
+| `check_in` | string | — | Check-in day, in the format YYYY-MM-DD, sent together with check_out or not at all, otherwise the call returns 400. The dates decide which room prices the page shows. |
+| `check_out` | string | — | Check-out day, the day you leave the property rather than the last night, in the format YYYY-MM-DD, strictly after check_in. |
+| `adults` | number | — | Number of adults, 1 or more. Default 2. |
+| `children` | number | — | Number of children, 0 or more. Default 0. |
+| `children_ages` | string | — | Ages of the children, comma-separated, one per child, each from 0 to 17; the count must match children. Empty while children is set sends every child as age 8. |
+| `rooms` | number | — | Number of rooms, 1 or more. Default 1. |
+| `language` | string | — | Language of the page, a Booking locale such as en-gb, en-us, fr, de, es, it, pt-pt, nl or ja; the aliases en, uk, gb, pt, zh and br are accepted. Default: the locale of the URL, so a page ending in .fr.html reads in Fren… |
+| `currency` | string | — | Three-letter ISO 4217 code the prices are shown in; room prices come back as numbers in that currency. Default USD; any other shape returns 400. |
 
 ### Python example
 
@@ -1015,19 +941,18 @@ type BookingHotelInfo = {
     occupancy?: string;
   }[];
   images?: string[];
-  address?: unknown;
-  results?: unknown[];
-  check_in?: unknown;
   currency?: string;
   hotel_id?: string;
   latitude?: string;
-  check_out?: unknown;
   longitude?: string;
   facilities?: string[];
   description?: string;
-  review_count?: unknown;
   review_label?: string;
   review_score?: number;
+  address?: string;
+  review_count?: number;
+  check_in?: string;
+  check_out?: string;
 };
 
 const params = new URLSearchParams({
@@ -1076,20 +1001,15 @@ Example response from the API reference, abridged — real values depend on the 
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/727407309.jpg?k=e4975a801d56b4506ef15a36f03bfcbce355fd7fd7c1cd03295b9fddb54e1863&o=",
     "https://cf.bstatic.com/xdata/images/hotel/max500/631101901.jpg?k=595529e00ec2f2728cebc83bc5eea707742c355d43c846a6b413502cb2c2ab77&o="
   ],
-  "address": null,
-  "results": [],
-  "check_in": null,
   "currency": "EUR",
   "hotel_id": "elysee-montmartre",
   "latitude": "48.8830527",
-  "check_out": null,
   "longitude": "2.3435835",
   "facilities": [
     "Parking",
     "Connexion Wi-Fi gratuite"
   ],
   "description": "L’établissement Hotel Elysée Montmartre se situe à Paris, à 1,1 km de ce lieu d’intérêt : Gare du Nord. Il possède un service de concierg…",
-  "review_count": null,
   "review_label": "note",
   "review_score": 9.3
 }
@@ -1099,31 +1019,30 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `url` | string |  |
-| `name` | string |  |
-| `rooms[]` | object[] |  |
+| `url` | string | URL of the property page, without tracking parameters. |
+| `name` | string | Name of the property, from the page header. |
+| `rooms[]` | object[] | Room offers read from the rate table: name with, when printed, beds, occupancy, price, price_display and currency. |
 | `rooms[].beds` | string |  |
 | `rooms[].name` | string |  |
 | `rooms[].currency` | string |  |
 | `rooms[].occupancy` | string |  |
-| `images` | string[] |  |
-| `address` | null |  |
-| `results` | any[] |  |
-| `check_in` | null |  |
-| `currency` | string |  |
-| `hotel_id` | string |  |
-| `latitude` | string |  |
-| `check_out` | null |  |
-| `longitude` | string |  |
-| `facilities` | string[] |  |
-| `description` | string |  |
-| `review_count` | null |  |
-| `review_label` | string |  |
-| `review_score` | number |  |
+| `images` | string[] | Photo URLs of the property, at most eight. |
+| `currency` | string | The currency code you asked for. |
+| `hotel_id` | string | Slug of the property in its URL, such as elysee-montmartre. |
+| `latitude` | string | Latitude of the property, taken from the map link. |
+| `longitude` | string | Longitude of the property, taken from the map link. |
+| `facilities` | string[] | Amenities and services listed on the page. |
+| `description` | string | Written description of the property. |
+| `review_label` | string | Word printed next to the score, such as Fabuleux or Wonderful. |
+| `review_score` | number | Guest score of the property on a scale of 10, when the page shows one. |
+| `address` | string | Address line printed under the property name, when the page shows one. |
+| `review_count` | number | Number of guest reviews, when the page shows it. |
+| `check_in` | string | Check-in time printed on the page, such as from 15:00. |
+| `check_out` | string | Check-out time printed on the page, such as until 12:00. |
 
 ## Booking Hotel Reviews API
 
-Guest comments for a Booking hotel URL. Featured reviews on the property page are used when the review list is not rendered.
+Read the guest reviews of one Booking.com property, ten per page: score, title, positive and negative comments, date and traveller type, from its URL.
 
 `GET | POST https://api.piloterr.com/v2/booking/hotel/reviews` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -1131,11 +1050,11 @@ Guest comments for a Booking hotel URL. Featured reviews on the property page ar
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | Required. Hotel URL. |
-| `language` | string | — | Optional. Default en-gb. |
-| `page` | number | — | Optional. Default 1. |
-| `country` | string | — | Optional. Two-letter market code. The value sent is the code, for example ar. It does not change the proxy. Booking sets the cookie explicit_language_preference and the Accept-Language header. If language is empty, this … |
-| `return_page_source` | boolean | — | Optional. Default false. true returns {"result": html} instead of JSON. A Chrome, Brave, or Internet Explorer proxy error is still HTTP 500, and that error page is not returned. |
+| `query` | string | ✅ | URL of a Booking property page (its path contains /hotel/) or of a Booking review list (reviewlist in its path). A plain name, another domain or any other page returns 400. When the review list renders nothing, the featu… |
+| `language` | string | — | Language of the reviews, a Booking locale such as en-gb, en-us, fr, de, es, it, pt-pt, nl or ja; the aliases en, uk, gb, pt, zh and br are accepted. Default: the locale of the URL in query, else en-gb. An unknown value r… |
+| `page` | number | — | Review page to read, 10 reviews per page. Default 1. |
+| `country` | string | — | Two-letter market code that sets the language of the review list when language is empty, for example ar for Spanish (Argentina) or pl for Polish. It does not rewrite a URL in query. Accepted codes: ar, at, be, br, ca, ch… |
+| `return_page_source` | boolean | — | Default false. With true the answer is the raw HTML of the review list page in a result field, instead of the parsed JSON. |
 
 ### Python example
 
@@ -1163,18 +1082,11 @@ print(json.dumps(data, indent=2, ensure_ascii=False)[:2000])
 ```typescript
 type BookingHotelReviews = {
   results?: {
-    date?: unknown;
-    room?: unknown;
-    score?: unknown;
-    title?: unknown;
-    negative?: unknown;
     positive?: string;
-    response?: unknown;
     country_code?: string;
     traveler_type?: string;
   }[];
   pagination?: {
-    next?: string;
     page?: number;
     per_page?: number;
     total_pages?: unknown;
@@ -1216,30 +1128,17 @@ Example response from the API reference, abridged — real values depend on the 
 {
   "results": [
     {
-      "date": null,
-      "room": null,
-      "score": null,
-      "title": null,
-      "negative": null,
       "positive": "« La localisation et l'accueil charmant et souriant de Valentina »",
-      "response": null,
       "country_code": "France",
       "traveler_type": "Mathilde"
     },
     {
-      "date": null,
-      "room": null,
-      "score": null,
-      "title": null,
-      "negative": null,
       "positive": "« Le confort ,le deco ,le personnel ,les petites touches d’attention - Superbes! »",
-      "response": null,
       "country_code": "France",
       "traveler_type": "Marina"
     }
   ],
   "pagination": {
-    "next": "https://www.booking.com/hotel/fr/elysee-montmartre.fr.html?offset=10",
     "page": 1,
     "per_page": 10,
     "total_pages": null,
@@ -1252,18 +1151,11 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `results[]` | object[] |  |
-| `results[].date` | null |  |
-| `results[].room` | null |  |
-| `results[].score` | null |  |
-| `results[].title` | null |  |
-| `results[].negative` | null |  |
+| `results[]` | object[] | Guest reviews on this page. From the review list: score, title, positive and negative comments, date, traveler_type, country_code, room and the property's respo |
 | `results[].positive` | string |  |
-| `results[].response` | null |  |
 | `results[].country_code` | string |  |
 | `results[].traveler_type` | string |  |
-| `pagination` | object |  |
-| `pagination.next` | string |  |
+| `pagination` | object | page, per_page (10), next — the URL of the next page when this one returned 10 reviews — and total_results and total_pages, which stay null on this endpoint. |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
 | `pagination.total_pages` | null |  |
@@ -1271,7 +1163,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Booking Hotel Search API
 
-Search Booking.com stays by city name, or by a city, region, district, landmark, airport or search URL. A hotel page URL belongs on hotel info.
+Search Booking.com stays by place name or page URL and get one page of property cards with price, guest score, stars and address, for given dates and guests.
 
 `GET | POST https://api.piloterr.com/v2/booking/hotel/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -1279,22 +1171,22 @@ Search Booking.com stays by city name, or by a city, region, district, landmark,
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | Required. City name such as Paris, or a Booking city or search URL. A hotel page URL belongs on hotel info. |
-| `country` | string | — | Optional. Two-letter market code. The value sent is the code, for example ar. It does not change the proxy. Booking sets the cookie explicit_language_preference and the Accept-Language header. If language is empty, this … |
-| `return_page_source` | boolean | — | Optional. Default false. true returns {"result": html} instead of JSON. A Chrome, Brave, or Internet Explorer proxy error is still HTTP 500, and that error page is not returned. |
-| `check_in` | string | — | Optional. YYYY-MM-DD. Send it only together with check_out, otherwise the API returns 400. |
-| `check_out` | string | — | Optional. YYYY-MM-DD. Required only when check_in is set, and it must be after check_in. |
-| `adults` | number | — | Optional. Default 2. |
-| `children` | number | — | Optional. Default 0. |
-| `children_ages` | string | — | Optional. One age per child. If children is set and this is empty, each child is 8. |
-| `rooms` | number | — | Optional. Default 1. |
-| `language` | string | — | Optional. Default en-gb. Unknown code returns 400. |
-| `currency` | string | — | Optional. Default USD. Must be 3 letters or the API returns 400. |
-| `page` | number | — | Optional. Default 1. |
-| `min_score` | string | — | Optional. 0 to 10. |
-| `stars` | string | — | Optional. 1-5 or any. |
-| `property_type` | string | — | Optional. hotels, apartments, hostels, villas, resorts, holiday homes. |
-| `sort_by` | string | — | Optional. price, review_score, distance, class. |
+| `query` | string | ✅ | Place to search, or the URL of a Booking search-results, city, region, district, landmark or airport page, read as it is. A plain name is resolved through Booking's place autocomplete. A hotel page URL, an attractions UR… |
+| `country` | string | — | Two-letter market code that sets the page language when language is empty, for example ar for Spanish (Argentina) or pl for Polish. An explicit language wins, and a pasted URL keeps its own locale. It does not change the… |
+| `return_page_source` | boolean | — | Default false. With true the answer is the raw HTML of the page in a result field, instead of the parsed JSON. |
+| `check_in` | string | — | Check-in day, in the format YYYY-MM-DD. Send it together with check_out or not at all, otherwise the call returns 400. |
+| `check_out` | string | — | Check-out day, the day you leave the property rather than the last night, in the format YYYY-MM-DD, strictly after check_in. |
+| `adults` | number | — | Number of adults in the party, 1 or more. Default 2. |
+| `children` | number | — | Number of children in the party, 0 or more. Default 0. |
+| `children_ages` | string | — | Ages of the children, comma-separated, one per child, each from 0 to 17; the count must match children. Empty while children is set sends every child as age 8. |
+| `rooms` | number | — | Number of rooms, 1 or more. Default 1. |
+| `language` | string | — | Language of the Booking page, a locale such as en-gb, en-us, fr, de, es, it, pt-pt, pt-br, nl or ja; the aliases en, uk, gb, pt, zh and br are accepted. Default en-gb; an unknown value returns 400. |
+| `currency` | string | — | Three-letter ISO 4217 code the prices are shown in; price comes back as a number in that currency. Default USD; any other shape returns 400. |
+| `page` | number | — | Result page to read, 25 cards per page. Default 1. |
+| `min_score` | string | — | Minimum guest score, from 0 to 10, with a dot or a comma as decimal separator. It becomes Booking's review_score filter, so 8 turns into 80. Out of range or not a number returns 400. |
+| `stars` | string | — | Star class of the properties: 1, 2, 3, 4 or 5, or any to read every class. Anything else returns 400. |
+| `property_type` | string | — | Type of accommodation: hotels, apartments, hostels, guest houses, homestays, bed and breakfasts, holiday homes, villas, motels, resorts, campsites or luxury tents. Any other value returns 400. |
+| `sort_by` | string | — | Order of the results: price, review_score, bayesian_review_score, distance, class, class_asc, class_and_price or review_score_and_price. Any other value returns 400. |
 
 ### Python example
 
@@ -1307,7 +1199,7 @@ response = requests.get(
     "https://api.piloterr.com/v2/booking/hotel/search",
     headers={"x-api-key": os.environ["PILOTERR_API_KEY"]},
     params={
-        "query": "Paris",
+        "query": "Lisbon",
     },
     timeout=120,
 )
@@ -1339,8 +1231,6 @@ type BookingHotelSearch = {
     next?: string;
     page?: number;
     per_page?: number;
-    total_pages?: unknown;
-    total_results?: unknown;
   };
   destination?: {
     label?: string;
@@ -1350,7 +1240,7 @@ type BookingHotelSearch = {
 };
 
 const params = new URLSearchParams({
-  "query": "Paris",
+  "query": "Lisbon",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/booking/hotel/search?${params}`, {
@@ -1371,7 +1261,7 @@ POST https://api.piloterr.com/v2/booking/hotel/search
 x-api-key: YOUR_API_KEY
 Content-Type: application/json
 
-{"query": "Paris"}
+{"query": "Lisbon"}
 ```
 </details>
 
@@ -1414,9 +1304,7 @@ Example response from the API reference, abridged — real values depend on the 
   "pagination": {
     "next": "https://www.booking.com/city/fr/paris.fr.html?offset=25",
     "page": 1,
-    "per_page": 25,
-    "total_pages": null,
-    "total_results": null
+    "per_page": 25
   },
   "destination": {
     "label": "Paris, Île-de-France, France",
@@ -1430,7 +1318,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `results[]` | object[] |  |
+| `results[]` | object[] | Property cards on this page: name, url, hotel_id, stars, review_score with review_label and review_count, price with price_display and currency, address, distri |
 | `results[].url` | string |  |
 | `results[].name` | string |  |
 | `results[].image` | string |  |
@@ -1443,20 +1331,18 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].review_label` | string |  |
 | `results[].review_score` | number |  |
 | `results[].price_display` | string |  |
-| `pagination` | object |  |
+| `pagination` | object | page, per_page (25) and next, the Booking URL of the next page; total_results and total_pages appear only when Booking prints a property count. |
 | `pagination.next` | string |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
-| `pagination.total_pages` | null |  |
-| `pagination.total_results` | null |  |
-| `destination` | object |  |
+| `destination` | object | The place the query resolved to: dest_id, dest_type and label; empty when the source URL carries no place. |
 | `destination.label` | string |  |
 | `destination.dest_id` | string |  |
 | `destination.dest_type` | string |  |
 
 ## Booking Location Search API
 
-Autocomplete a place name, or a Booking city URL such as https://www.booking.com/city/fr/paris.fr.html. The URL is read as the place name. return_page_source is not supported and returns 400.
+Turn a place name, or a Booking page URL, into Booking's own destination suggestions: up to five places with id, type, label and coordinates.
 
 `GET | POST https://api.piloterr.com/v2/booking/location/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -1464,9 +1350,9 @@ Autocomplete a place name, or a Booking city URL such as https://www.booking.com
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | Required. Place name or a Booking URL. A city URL is read as the place name. |
-| `language` | string | — | Optional. Default en-gb. |
-| `country` | string | — | Optional. Two-letter market code. The value sent is the code, for example ar. It does not change the proxy. Booking sets the cookie explicit_language_preference and the Accept-Language header. If language is empty, this … |
+| `query` | string | ✅ | Place to resolve: free text such as a city, an airport or a landmark, or a Booking URL. From a URL, the ss value of its query or the last segment of its path is read as the place name. Empty text, or a URL on a domain ot… |
+| `language` | string | — | Language of the suggestions, a Booking locale such as en-gb, en-us, fr, de, es, it, pt-pt, nl or ja; the aliases en, uk, gb, pt, zh and br are accepted. The labels come back in that language. Default en-gb; an unknown va… |
+| `country` | string | — | Two-letter market code that sets the language of the suggestions when language is empty, for example ar for Spanish (Argentina) or pl for Polish. Accepted codes: ar, at, be, br, ca, ch, cl, cn, co, cz, de, dk, es, fi, fr… |
 
 ### Python example
 
@@ -1479,7 +1365,7 @@ response = requests.get(
     "https://api.piloterr.com/v2/booking/location/search",
     headers={"x-api-key": os.environ["PILOTERR_API_KEY"]},
     params={
-        "query": "Paris",
+        "query": "Marseille",
     },
     timeout=120,
 )
@@ -1502,12 +1388,11 @@ type BookingLocationSearch = {
     dest_type?: string;
     longitude?: number;
     country_code?: string;
-    hotels_count?: unknown;
   }[];
 };
 
 const params = new URLSearchParams({
-  "query": "Paris",
+  "query": "Marseille",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/booking/location/search?${params}`, {
@@ -1528,7 +1413,7 @@ POST https://api.piloterr.com/v2/booking/location/search
 x-api-key: YOUR_API_KEY
 Content-Type: application/json
 
-{"query": "Paris"}
+{"query": "Marseille"}
 ```
 </details>
 
@@ -1547,8 +1432,7 @@ Example response from the API reference, abridged — real values depend on the 
       "subtitle": "Île-de-France, France",
       "dest_type": "city",
       "longitude": 2.35147643089294,
-      "country_code": "fr",
-      "hotels_count": null
+      "country_code": "fr"
     },
     {
       "label": "Centre de Paris, Paris, Île-de-France, France",
@@ -1558,8 +1442,7 @@ Example response from the API reference, abridged — real values depend on the 
       "subtitle": "Paris, Île-de-France, France",
       "dest_type": "district",
       "longitude": 2.33013200759888,
-      "country_code": "fr",
-      "hotels_count": null
+      "country_code": "fr"
     }
   ]
 }
@@ -1569,7 +1452,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `results[]` | object[] |  |
+| `results[]` | object[] | Place suggestions from Booking's search box, at most five: dest_id, dest_type (city, district, airport, landmark, region or country), label, title, subtitle, co |
 | `results[].label` | string |  |
 | `results[].title` | string |  |
 | `results[].dest_id` | string |  |
@@ -1578,13 +1461,12 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].dest_type` | string |  |
 | `results[].longitude` | number |  |
 | `results[].country_code` | string |  |
-| `results[].hotels_count` | null |  |
 
 ## Code examples in other languages
 
 Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads your key from the `PILOTERR_API_KEY` environment variable.
 
-| Language | Attraction Info | Attraction Search | Car Search | Countries | Destination | Flight Search | Hotel Info | Hotel Reviews | Hotel Search | Location Search |
+| Language | Attraction Info | Attraction Search | Car Search | Countries | Destination Info | Flight Search | Hotel Info | Hotel Reviews | Hotel Search | Location Search |
 |---|---|---|---|---|---|---|---|---|---|---|
 | cURL (Bash) | [`attraction-info`](examples/curl/attraction_info.sh) | [`attraction-search`](examples/curl/attraction_search.sh) | [`car-search`](examples/curl/car_search.sh) | [`destination-countries`](examples/curl/destination_countries.sh) | [`destination-info`](examples/curl/destination_info.sh) | [`flight-search`](examples/curl/flight_search.sh) | [`hotel-info`](examples/curl/hotel_info.sh) | [`hotel-reviews`](examples/curl/hotel_reviews.sh) | [`hotel-search`](examples/curl/hotel_search.sh) | [`location-search`](examples/curl/location_search.sh) |
 | PHP | [`attraction-info`](examples/php/attraction_info.php) | [`attraction-search`](examples/php/attraction_search.php) | [`car-search`](examples/php/car_search.php) | [`destination-countries`](examples/php/destination_countries.php) | [`destination-info`](examples/php/destination_info.php) | [`flight-search`](examples/php/flight_search.php) | [`hotel-info`](examples/php/hotel_info.php) | [`hotel-reviews`](examples/php/hotel_reviews.php) | [`hotel-search`](examples/php/hotel_search.php) | [`location-search`](examples/php/location_search.php) |
@@ -1607,7 +1489,7 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 - **No infrastructure** — no proxies, headless browsers or CAPTCHA solving to run yourself.
 - **Structured JSON** — stable, documented fields instead of brittle HTML selectors.
 - **Pay per request** — transparent credit cost per endpoint, failed requests are retried for you.
-- **One API key, hundreds of sources** — Booking plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library).
+- **One API key, hundreds of sources** — Booking plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library?utm_source=github&utm_medium=referral&utm_campaign=booking-scraper).
 - **Any language** — plain HTTPS + JSON, with examples for Python, TypeScript, cURL, PHP, C#, Go, Java, Ruby and Node.js.
 - **Run it over a list** — [Piloterr Dataflow](https://github.com/piloterr/dataflow) calls this API for every row of a CSV or a list, once or on a schedule, and returns the results as a file, an alert or a webhook.
 
@@ -1623,11 +1505,11 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/booking/attraction/info` **300**, `/v2/booking/attraction/search` **300**, `/v2/booking/car/search` **300**, `/v2/booking/destination/countries` **300**, `/v2/booking/destination/info` **300**, `/v2/booking/flight/search` **300**, `/v2/booking/hotel/info` **300**, `/v2/booking/hotel/reviews` **300**, `/v2/booking/hotel/search` **300**, `/v2/booking/location/search` **300**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/booking/attraction/info` **300**, `/v2/booking/attraction/search` **300**, `/v2/booking/car/search` **300**, `/v2/booking/destination/countries` **300**, `/v2/booking/destination/info` **300**, `/v2/booking/flight/search` **300**, `/v2/booking/hotel/info` **300**, `/v2/booking/hotel/reviews` **300**, `/v2/booking/hotel/search` **300**, `/v2/booking/location/search` **300**. See the [Piloterr website](https://www.piloterr.com?utm_source=github&utm_medium=referral&utm_campaign=booking-scraper) for plans.
 
 ### What data does the Booking API return?
 
-Each endpoint returns structured JSON: **Booking Attraction Info** — `url`, `name`, `image`, `price`, `rating`, `address`; **Booking Attraction Search** — `results[]`, `results[].url`, `results[].city`, `results[].name`, `results[].image`, `results[].price`; **Booking Car Search** — `results[]`, `results[].car`, `results[].url`, `results[].price`, `results[].currency`, `results[].supplier`; **Booking Countries** — `results[]`, `results[].url`, `results[].name`, `results[].country_code`, `results[].hotels_count`, `pagination`.
+Each endpoint returns structured JSON: **Booking Attraction Info** — `url`, `name`, `image`, `price`, `rating`, `currency`; **Booking Attraction Search** — `results[]`, `results[].url`, `results[].name`, `results[].image`, `results[].price`, `results[].rating`; **Booking Car Search** — `results[]`, `results[].car`, `results[].url`, `results[].price`, `results[].currency`, `results[].price_display`; **Booking Countries** — `results[]`, `results[].url`, `results[].name`, `results[].country_code`, `results[].hotels_count`, `pagination`.
 
 ### How do I paginate Booking results?
 
@@ -1674,20 +1556,20 @@ Use Piloterr from your own language with a typed client:
 ## Support
 
 - 💬 Join the [Piloterr Discord](https://discord.gg/CFj3ph8aHU) to ask questions and share what you build.
-- 📚 Browse the [API reference (OpenAPI)](https://app.piloterr.com/openapi) and the [Piloterr library](https://www.piloterr.com/library).
-- 🔑 [Get your API key](https://app.piloterr.com).
+- 📚 Browse the [API reference (OpenAPI)](https://app.piloterr.com/openapi) and the [Piloterr library](https://www.piloterr.com/library?utm_source=github&utm_medium=referral&utm_campaign=booking-scraper).
+- 🔑 [Get your API key](https://app.piloterr.com/register?utm_source=github&utm_medium=referral&utm_campaign=booking-scraper).
 
 ---
 
 <p align="center">
-  <a href="https://www.piloterr.com">
+  <a href="https://www.piloterr.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=booking-scraper">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="Piloterr" height="32">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://www.piloterr.com">Piloterr</a> — web scraping APIs for e-commerce, search, real estate and more, one API key.</sub>
+  <sub>Built by <a href="https://www.piloterr.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=booking-scraper">Piloterr</a> — web scraping APIs for e-commerce, search, real estate and more, one API key.</sub>
 </p>
 
 <sub>Booking is a trademark of its respective owner. This repository is not affiliated with or endorsed by Booking. Examples are released under the MIT license.</sub>

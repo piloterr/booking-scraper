@@ -1,5 +1,5 @@
 <?php
-// Booking Destination API – PHP example (ext-curl)
+// Booking Destination Info API – PHP example (ext-curl)
 // Usage: PILOTERR_API_KEY=your-key php destination_info.php
 
 $params = http_build_query([

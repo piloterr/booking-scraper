@@ -1,4 +1,4 @@
-# Booking Destination API – Ruby example (stdlib only)
+# Booking Destination Info API – Ruby example (stdlib only)
 # Usage: PILOTERR_API_KEY=your-key ruby destination_info.rb
 require "json"
 require "net/http"

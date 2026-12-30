@@ -1,4 +1,4 @@
-// Booking Destination API – C# example (.NET 6+, top-level statements)
+// Booking Destination Info API – C# example (.NET 6+, top-level statements)
 // Usage: dotnet new console -n Piloterr && copy this file to Program.cs
 //        PILOTERR_API_KEY=your-key dotnet run
 using System.Text.Json;

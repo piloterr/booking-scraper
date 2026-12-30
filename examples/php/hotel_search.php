@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php hotel_search.php
 
 $params = http_build_query([
-    'query' => 'Paris',
+    'query' => 'Lisbon',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/booking/hotel/search?' . $params);

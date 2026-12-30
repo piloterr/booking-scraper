@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Booking Destination API – cURL example
+# Booking Destination Info API – cURL example
 # Usage: PILOTERR_API_KEY=your-key ./destination_info.sh
 set -euo pipefail
 
